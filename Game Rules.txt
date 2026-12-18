@@ -1,0 +1,27 @@
+Your goal is to achieve the highest score possible.
+*Defeating an enemy: +10 points
+*Collecting a coin: +20 points
+
+Enemies move to the right from the top of the screen. When they go offscreen, they drop down and start again from the left.
+If an enemy reaches the bottom, you lose 50 points.
+Enemy bullets deal 1 damage. You have 4 health, but if an enemy touches you, it’s instant death.
+
+The game starts with 1 enemy. With each new level, the number of enemies and their speed increase.
+Every 5 levels, enemies gain +1 maximum health (starting from 2).
+The level finishes once the screen has no active enemies, including those that have exited the screen.
+
+Contact with an enemy bullet grants 1 second of bullet invincibility, but colliding with an enemy remains fatal.
+
+The magnet pulls in collectibles (coins and health packs).
+
+The shield blocks enemy bullets.
+
+Collect the Triple Shot to deal more damage.
+
+
+Get ready, have fun, and aim for a high score!
+
+
+
+
+
